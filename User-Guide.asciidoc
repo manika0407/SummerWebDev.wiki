@@ -3,8 +3,8 @@ By Manika Sharma
 Project Description:
 ReadGood is a platform where book lovers can buy and sell books at a reasonable price. The Books are posted by special kind of users-Sellers. And Buyers can then put a buying request on that sending the details like Shipping Address, Quantity or any personalised Message if they want. ReadGood is a perfect platform for people who love to read books but cannot due to the hefty prices of books available in market. ReadGood can also be used by people who want to get rid of all the books they dont need anymore. 
 
-Actors:
-Sellers:
+*Actors: *
+*Sellers:*
 * posts the books on this website. 
 * In order to add the book, Sellers need either of ISBN, Name or Author name.
 * Sellers also need to provide Inventory and Price at which they are selling Things.
@@ -13,21 +13,21 @@ Sellers:
 * Apart from adding and editing books, Sellers can also Accept or reject orders that they have received from buyers. 
 * Seller will not be able to accept any order whose quantity is more than inventory of that book. 
 * Seller needs to upload His Venmo Account so that If a buyer decides to buy book, buyer can transfer money to Seller’s venmo account
-2. Buyers: 
+*2. Buyers: *
 * Buyers are the users who can see the books uploaded by all the sellers of this 	     website. 
 * Buyers can also search for books by either name, author or ISBN. 
 * If a buyer is interested in some book, he can then put a buying request on that book by providing his shipping address, quantity desired, email and any personalised message(Optional). 
 Buyer can also follow any seller who is posting the books that buyer likes. He can unfollow the seller anytime too.
-3. Admin:
+*3. Admin:*
 * Admin is a kind of superuser. 
 * He can see all the users that have made an account on this website. 
 * He can delete any user if he feels that he is uploading some bad books on website. 
 * He can also view orders list, followers list and list of books. He can delete any book if he feels that this book is not suitable for this website.
 
  
-Navigation:
+*Navigation:*
 When user logins, the control goes to profile. What appears on his screen depends on His Role
-For Seller:
+*For Seller:*
 When Seller logins with correct credentials, The control immeditely goes to His Profile, He can click to see either His Uploaded Books Or Recieved Orders
 
  In uploaded Books, He will see all the books that He has uploaded along with the images and title of those books
@@ -42,7 +42,7 @@ In order to add a new book, Seller needs to provide 3 things- Either Isbn name o
 
 In Received Orders, Sellers can view all the received orders along with details such as Buyer’s name, quantity and Buyer’s message. He can then accept or delete this request. Seller cannot accept any order whose quantity is more than inventory. 
 
-2.  For Buyers
+*2.  For Buyers*
 After a buyer logins with correct credentials, The control goes to buyer profile page.
 
 Buyer can either view the sellers he follows or he can view his past orders to view the status of them. 
@@ -60,7 +60,7 @@ And if he likes some book , he can then put an offer on it.
 In order to put an offer, buyer needs to provide his address, email, quantity and Message(optional)
 Both Buyer and Seller can update their user details anytime. 
 
-3. For Admin
+*3. For Admin*
 When admin logs in, the control goes to a page where admin can see four things
 User
 Book
@@ -69,16 +69,17 @@ Orders
 Admin can delete or add a user/ book/ order status. 
 
 
-What A Guest User Can Do? 
+*What A Guest User Can Do?* 
 A user that hasnt created an account on website can view list of all the books that are uploaded on website. But to see further details of Book or Seller that has uploaded the book, guest user will be prompted to create an account on website. 
 
-Google and Facebook Authentication:
+*Google and Facebook Authentication:*
 The users that authenticate through google or facebook becomes buyers and can then explore the books and add an order if they like some book. 
 
-Usage of Google Books API
+*Usage of Google Books API*
 When Seller wants to sell a book, he posts three things- either isbn/name/author , price and inventory. Then Google books api is called with the query= isbn/name/author. If google books api returns a valid response, then that book is saved to user’s database. 
 https://www.googleapis.com/books/v1/volumes?q=search+terms
-Login Credentials
+
+*SampleLogin Credentials*
 Mock data for Seller manika/manika, abhinav/abhinav
 Buyer: manshu/manshu , ken/ken
 Admin: admin/admin
